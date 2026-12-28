@@ -3,7 +3,7 @@
 **Tool:** Claude (Anthropic) in agent mode, with a code sandbox, file tools and a shell. AI wrote the first version of the code, tests and documents in this repo in a single working session; the candidate is expected to review, run and be able to defend all of it (see WALKTHROUGH.md).
 
 ## How it was prompted
-1. Prompt: the assessment PDF attached, plus "Solve this coding assignment". No other steering.
+1. Prompt: the assessment PDF attached, plus "Solve this coding assignment which involves 2 cases in it. One is a gateway and other is a solution". No other steering.
 2. The assistant read the PDF, split the work into Part 1 and Part 2, set explicit design rules from the brief (thin vertical slice, defensible over broad, state assumptions, config not code, untrusted annex content), and built in stages: config/data -> core modules -> tests -> evals -> diagrams -> docs.
 
 ## What the AI returned and how it was applied
