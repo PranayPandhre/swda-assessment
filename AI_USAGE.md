@@ -1,6 +1,6 @@
 # AI usage declaration
 
-**Tool:** Claude (Anthropic) in agent mode, with a code sandbox, file tools and a shell. AI wrote the first version of the code, tests and documents in this repo in a single working session; the candidate is expected to review, run and be able to defend all of it (see WALKTHROUGH.md). *Candidate: edit this file to reflect your own review and any changes you made.*
+**Tool:** Claude (Anthropic) in agent mode, with a code sandbox, file tools and a shell. AI wrote the first version of the code, tests and documents in this repo in a single working session; the candidate is expected to review, run and be able to defend all of it (see WALKTHROUGH.md). 
 
 ## How it was prompted
 1. Prompt: the assessment PDF attached, plus "Solve this coding assignment". No other steering.
